@@ -1,0 +1,26 @@
+# Pinned to the versions this project was built and verified with.
+#
+# GPU install (default PyPI torch is the CUDA build on Linux):
+#   pip install -r requirements.txt
+#
+# CPU-only install (much smaller download, no CUDA libraries):
+#   pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+# (the second command sees torch already satisfied and skips it)
+
+torch==2.9.1
+transformers==5.25.0
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
+huggingface-hub==2.5.0
+safetensors==0.8.0
+tokenizers==0.23.3
+
+gradio==6.33.0
+
+scikit-learn==1.9.1
+matplotlib==3.11.2
+numpy==2.5.5
+
+pytest==9.2.0
